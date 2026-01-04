@@ -1,0 +1,14 @@
+{
+  "name": "quest-vr-chat-server",
+  "version": "1.0.0",
+  "description": "Socket.io server for QuestConnect VR Chat",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "socket.io": "^4.7.4"
+  }
+}

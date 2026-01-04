@@ -1,0 +1,50 @@
+{
+  "name": "quest-vr-chat",
+  "version": "1.0.0",
+  "description": "VR Chat Application for Meta Quest 3S with multiplayer support",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "start": "node server/production-server.js"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "three": "^0.160.0",
+    "@react-three/fiber": "^8.15.12",
+    "@react-three/drei": "^9.92.7",
+    "@react-three/xr": "^5.7.1",
+    "socket.io-client": "^4.7.4",
+    "simple-peer": "^9.11.1",
+    "zustand": "^4.4.7",
+    "uuid": "^9.0.1",
+    "express": "^4.18.2",
+    "socket.io": "^4.7.4",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18",
+    "@types/three": "^0.160.0",
+    "@types/uuid": "^9.0.7",
+    "@vitejs/plugin-react": "^4.2.1",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.10"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "vr",
+    "chat",
+    "multiplayer",
+    "meta-quest",
+    "socket.io",
+    "react-three-fiber",
+    "webxr"
+  ],
+  "author": "QuestConnect VR",
+  "license": "MIT"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://railway.app/schema.json",
+  "name": "quest-connect-vr",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server/production-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.4"
+  },
+  "build": {
+    "builder": "NIXPACKS",
+    "buildCommand": "npm run build"
+  },
+  "deploy": {
+    "startCommand": "npm start",
+    "restartPolicy": "on-failure"
+  }
+}
